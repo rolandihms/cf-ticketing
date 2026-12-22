@@ -21,7 +21,7 @@
     "@planetscale/database": "^2.0.0",
     "kysely": "^0.29.6",
     "kysely-planetscale": "^1.7.1",
-    "mysql2": "^3.24.6",
+    "mysql2": "^3.27.0",
     "pg": "^8.23.1",
     "ulidx": "^2.4.1"
   },
